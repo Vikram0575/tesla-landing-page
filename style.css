@@ -1,0 +1,188 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #111;
+  background: #fff;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.9);
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #e82127;
+}
+
+.btn-order {
+  background: #e82127;
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-order:hover {
+  background: #c41821;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url("https://tesla-cdn.thron.com/delivery/public/image/tesla/9b61c0d6-6d9c-49ea-8d55-d7a2f0e5c2b7/bvlatuR/std/0x0/hero-model-s") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #111;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin: 15px 0;
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn.dark {
+  background: #111;
+  color: #fff;
+}
+
+.btn.dark:hover {
+  background: #333;
+}
+
+.btn.light {
+  background: #eee;
+  color: #111;
+}
+
+.btn.light:hover {
+  background: #ddd;
+}
+
+/* Models Section */
+.models {
+  padding: 80px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.model-box {
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.model-box img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.model-box:hover {
+  transform: translateY(-10px);
+}
+
+.model-box h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.model-box p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {opacity: 0; transform: translateY(-50px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translateY(50px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
